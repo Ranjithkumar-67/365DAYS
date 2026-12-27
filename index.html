@@ -10,7 +10,7 @@
   <title>365 Day Savings Challenge — Coin Jar Edition</title>
 
   <!-- Inline Web App Manifest for Android "Add to Home screen" -->
-  <link rel="manifest" href="data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%22365%20Day%20Savings%20Coin%20Jar%22%2C%22short_name%22%3A%22365%20Coin%20Jar%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23FAF8F5%22%2C%22theme_color%22%3A%22%230F4C45%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20100%20100'%3E%3Crect%20width%3D'100'%20height%3D'100'%20rx%3D'22'%20fill%3D'%230F4C45'%2F%3E%3Ccircle%20cx%3D'50'%20cy%3D'52'%20r%3D'30'%20fill%3D'%23C87B42'%20stroke%3D'%23E6C77A'%20stroke-width%3D'4'%2F%3E%3Ctext%20x%3D'50'%25%20y%3D'55'%25%20font-size%3D'26'%20font-weight%3D'bold'%20text-anchor%3D'middle'%20dominant-baseline%3D'middle'%20fill%3D'%23FFFDF8'%20font-family%3D'Georgia%2Cserif'%3E365%3C%2Ftext%3E%3C%2Fsvg%3E%22%2C%22sizes%22%3A%22192x192%20512x512%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%7D%5D%7D">
+  <link rel="manifest" href="data:application/manifest+json;charset=utf-8,%7B%22name%22%3A%22365%20Day%20Savings%20Coin%20Jar%22%2C%22short_name%22%3A%22365%20Coin%20Jar%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23FAF8F5%22%2C%22theme_color%22%3A%22%232E2A8C%22%2C%22icons%22%3A%5B%7B%22src%22%3A%22data%3Aimage%2Fsvg%2Bxml%3Butf8%2C%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20100%20100'%3E%3Crect%20width%3D'100'%20height%3D'100'%20rx%3D'22'%20fill%3D'%232E2A8C'%2F%3E%3Ccircle%20cx%3D'50'%20cy%3D'52'%20r%3D'30'%20fill%3D'%23C87B42'%20stroke%3D'%23E6C77A'%20stroke-width%3D'4'%2F%3E%3Ctext%20x%3D'50'%25%20y%3D'55'%25%20font-size%3D'26'%20font-weight%3D'bold'%20text-anchor%3D'middle'%20dominant-baseline%3D'middle'%20fill%3D'%23FFFDF8'%20font-family%3D'Georgia%2Cserif'%3E365%3C%2Ftext%3E%3C%2Fsvg%3E%22%2C%22sizes%22%3A%22192x192%20512x512%22%2C%22type%22%3A%22image%2Fsvg%2Bxml%22%7D%5D%7D">
 
   <style>
     /* Luxury Coin Jar Design Tokens: Pearl Ivory, Brushed Gold, Deep Imperial Emerald & Warm Copper */
@@ -18,20 +18,20 @@
       --bg-ivory: #FAF8F5;
       --bg-card: rgba(255, 255, 255, 0.92);
       --bg-elevated: #F3EFE8;
-      --ink-primary: #14211F;
-      --ink-secondary: #52615D;
-      --ink-muted: #7D8B86;
+      --ink-primary: #1D1C2E;
+      --ink-secondary: #56546E;
+      --ink-muted: #83819A;
       --gold: #C5A059;
       --gold-bright: #E6C77A;
       --gold-deep: #9A7734;
       --copper: #B86B35;
       --copper-bright: #E39F6C;
       --copper-deep: #7F4219;
-      --emerald: #0F4C45;
-      --emerald-light: #196B61;
-      --emerald-soft: rgba(15, 76, 69, 0.09);
-      --tier-easy: #15803D;
-      --tier-easy-bg: rgba(21, 128, 61, 0.1);
+      --emerald: #2E2A8C;
+      --emerald-light: #423DAE;
+      --emerald-soft: rgba(46,42,140, 0.09);
+      --tier-easy: #423DAE;
+      --tier-easy-bg: rgba(46,42,140, 0.1);
       --tier-med: #B45309;
       --tier-med-bg: rgba(180, 83, 9, 0.1);
       --tier-hard: #9F1239;
@@ -100,7 +100,7 @@
       height: 480px;
       top: 28%;
       right: -140px;
-      background: radial-gradient(circle, rgba(15, 76, 69, 0.2), transparent 70%);
+      background: radial-gradient(circle, rgba(46,42,140, 0.2), transparent 70%);
       animation-delay: -6s;
     }
 
@@ -162,11 +162,11 @@
     .motivation-banner {
       padding: 18px 20px;
       margin-bottom: 16px;
-      background: linear-gradient(135deg, #0F4C45 0%, #155E55 62%, #1E3A36 100%);
+      background: linear-gradient(135deg, #2E2A8C 0%, #423DAE 62%, #2B2955 100%);
       color: #FAF8F5;
       border: 1px solid rgba(230, 199, 122, 0.55);
       border-radius: var(--radius-lg);
-      box-shadow: 0 16px 36px -12px rgba(15, 76, 69, 0.45);
+      box-shadow: 0 16px 36px -12px rgba(46,42,140, 0.45);
       animation: fadeSlideUp 0.4s ease both;
     }
 
@@ -270,7 +270,7 @@
       font-weight: 600;
       color: var(--emerald);
       background: var(--emerald-soft);
-      border: 1px solid rgba(15, 76, 69, 0.22);
+      border: 1px solid rgba(46,42,140, 0.22);
       padding: 6px 12px;
       border-radius: 999px;
     }
@@ -319,7 +319,7 @@
     input:focus,
     select:focus {
       border-color: var(--emerald);
-      box-shadow: 0 0 0 3px rgba(15, 76, 69, 0.14);
+      box-shadow: 0 0 0 3px rgba(46,42,140, 0.14);
     }
 
     /* Live Dashboard */
@@ -344,8 +344,8 @@
     }
 
     .stat-card.emerald-card {
-      background: linear-gradient(160deg, rgba(15, 76, 69, 0.08), rgba(255, 255, 255, 0.95));
-      border-color: rgba(15, 76, 69, 0.35);
+      background: linear-gradient(160deg, rgba(46,42,140, 0.08), rgba(255, 255, 255, 0.95));
+      border-color: rgba(46,42,140, 0.35);
     }
 
     .stat-card.span-mobile {
@@ -524,12 +524,12 @@
     .btn-emerald {
       background: linear-gradient(135deg, var(--emerald), var(--emerald-light));
       color: #FAF8F5;
-      box-shadow: 0 8px 20px -6px rgba(15, 76, 69, 0.45);
+      box-shadow: 0 8px 20px -6px rgba(46,42,140, 0.45);
     }
 
     .btn-gold {
       background: linear-gradient(135deg, var(--gold-bright), var(--gold));
-      color: #14211F;
+      color: #1D1C2E;
       box-shadow: 0 8px 20px -6px rgba(197, 160, 89, 0.45);
     }
 
@@ -571,7 +571,7 @@
     .tab-btn.active {
       background: var(--emerald);
       color: #FAF8F5;
-      box-shadow: 0 4px 12px rgba(15, 76, 69, 0.28);
+      box-shadow: 0 4px 12px rgba(46,42,140, 0.28);
     }
 
     /* =====================================================================
@@ -605,7 +605,7 @@
     .mason-jar {
       position: relative;
       width: 100%;
-      min-width: 650px;
+      min-width: 760px;
       max-width: 790px;
       margin: 0 auto;
       display: flex;
@@ -622,10 +622,10 @@
       background:
         repeating-linear-gradient(
           90deg,
-          rgba(15, 76, 69, 0.28) 0 3px,
+          rgba(46,42,140, 0.28) 0 3px,
           rgba(255, 255, 255, 0.85) 3px 14px
         );
-      box-shadow: 0 4px 10px rgba(15, 76, 69, 0.14);
+      box-shadow: 0 4px 10px rgba(46,42,140, 0.14);
       position: relative;
       z-index: 3;
     }
@@ -650,9 +650,9 @@
       background: linear-gradient(135deg, rgba(255, 255, 255, 0.88) 0%, rgba(250, 248, 245, 0.72) 55%, rgba(235, 229, 218, 0.52) 100%);
       box-shadow:
         inset 18px 0 30px -16px rgba(255, 255, 255, 0.95),
-        inset -18px 0 28px -18px rgba(15, 76, 69, 0.14),
+        inset -18px 0 28px -18px rgba(46,42,140, 0.14),
         inset 0 -18px 26px -14px rgba(184, 107, 53, 0.16),
-        0 20px 44px -18px rgba(15, 76, 69, 0.25);
+        0 20px 44px -18px rgba(46,42,140, 0.25);
       overflow: hidden;
     }
 
@@ -736,7 +736,7 @@
     .coin-tile:hover {
       transform: translateY(-2px) scale(1.12);
       z-index: 5;
-      box-shadow: 0 8px 16px -6px rgba(15, 76, 69, 0.35);
+      box-shadow: 0 8px 16px -6px rgba(46,42,140, 0.35);
     }
 
     /* Completed / Saved: Metallic 3D Brushed Copper & Gold Stamped Coin */
@@ -889,7 +889,7 @@
     }
 
     tr.reached td {
-      background: rgba(15, 76, 69, 0.05);
+      background: rgba(46,42,140, 0.05);
     }
 
     .badge-m {
@@ -945,7 +945,7 @@
     pre {
       margin-top: 8px;
       padding: 10px;
-      background: #14211F;
+      background: #1D1C2E;
       color: #E6C77A;
       border-radius: 8px;
       font-size: 0.75rem;
@@ -994,7 +994,7 @@
       width: 74px;
       height: 102px;
       border-radius: 12px;
-      background: linear-gradient(150deg, var(--emerald), #0A332E);
+      background: linear-gradient(150deg, var(--emerald), #1E1B5E);
       border: 1.5px solid var(--gold-bright);
       color: var(--gold-bright);
       display: flex;
@@ -1079,6 +1079,11 @@
       transform: translateX(-50%) translateY(0);
       opacity: 1;
     }
+  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after, *::placeholder { font-family: "Cinzel Decorative", Georgia, serif !important; }
+    .script-box { font-family: monospace !important; }
   </style>
 </head>
 <body>
@@ -1470,7 +1475,7 @@
 
       function triggerConfetti() {
         confettiLayer.innerHTML = '';
-        const colors = ['#E6C77A', '#C5A059', '#E39F6C', '#0F4C45', '#FAF8F5'];
+        const colors = ['#E6C77A', '#C5A059', '#E39F6C', '#2E2A8C', '#FAF8F5'];
         for (let i = 0; i < 42; i++) {
           const piece = document.createElement('div');
           piece.className = 'confetti-piece';
